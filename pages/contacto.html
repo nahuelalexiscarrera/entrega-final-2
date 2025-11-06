@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body class="contacto">
+  <!-- ========== HEADER ========== -->
+  <header>
+    <h1>Nombre/Logo <span>Empresa</span></h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL ========== -->
+  <main>
+    <h2>Hablemos</h2>
+    <section>
+      <div class="conteiner">
+        <form action="/submit" method="post">
+          <label for="Nombre">Nombre y Apellido</label>
+          <input type="text" id="Nombre" name="Nombre">
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="Email">
+
+          <label for="mensaje">Contanos tu idea</label>
+          <textarea id="mensaje" name="mensaje"></textarea>
+
+          <input type="submit" value="¡Sí! Hablemos">
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== SPOTIFY PLAYER ========== -->
+  <div class="spotify-player">
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/6SI8gRsytwDGRzABTXpkxp?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer">
+      <p>&copy; 2025 Mi primera chamba - Todos los derechos reservados | by Alexis Carrera</p>
+      <div class="footer-redes">
+        <a href="https://www.instagram.com" target="_blank">
+          <img src="../img/instagram.png" alt="Instagram">
+        </a>
+        <a href="https://www.linkedin.com" target="_blank">
+          <img src="../img/linkedin.png" alt="LinkedIn">
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,288 @@
+/* ========== RESET GENERAL ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: rgb(255, 251, 0);
+  display: flex;
+  flex-direction: column;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ====== BACKGROUNDS POR PÁGINA ====== */
+body.inicio {
+  background-image: url(../img/inicio.png);
+}
+
+body.nosotros {
+  background-image: url(../img/nosotros.png);
+}
+
+body.servicios {
+  background-image: url(../img/servicios.png);
+}
+
+body.contacto {
+  background-image: url(../img/contacto.png);
+}
+
+/* ========== HEADER ========== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: white;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+/* ========== BOTONES ========== */
+.boton {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  border: 1px solid #ddd;
+  background: transparent;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ========== INDEX ========== */
+.contenido {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.contenido h2 {
+  font-size: 5rem;
+  margin-bottom: 20px;
+}
+
+/* ========== NOSOTROS ========== */
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  gap: 40px;
+}
+
+/* Columna texto */
+.about-text {
+  flex: 1;
+  color: #f5f5f5;
+}
+
+.about-text h2 {
+  font-size: 5rem;
+  margin-bottom: 40px;
+  color: #fbff00;
+}
+
+.about-text h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.about-text h4 {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #aaa;
+}
+
+.about-text p {
+  margin-bottom: 30px;
+  line-height: 1.9;
+  color: #ddd;
+}
+
+/* Columna video */
+.about-video {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-video video {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  filter: grayscale(100%) brightness(0.7);
+}
+
+/* ========== SERVICIOS ========== */
+.servicios-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 60px auto;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+/* Columna izquierda: texto */
+.servicios-texto {
+  flex: 1;
+}
+
+.servicios-texto h2 {
+  font-size: 5rem;
+  margin-bottom: 40px;
+  color: #fbff00;
+}
+
+.servicios-texto h3 {
+  font-size: 2rem;
+  color: #e0e0e0;
+  margin-bottom: 10px;
+}
+
+.servicios-texto p {
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Columna derecha: imagen */
+.servicios-imagen {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.servicios-imagen img {
+  max-width: 100%;
+  border-radius: 8px;
+  opacity: 0.85;
+}
+
+/* ========== CONTACTO ========== */
+main h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 40px 0 20px;
+  color: #fbff00;
+}
+
+.conteiner {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  color: #aaa;
+}
+
+form label {
+  margin: 15px 0 5px;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  background: #222;
+  color: white;
+}
+
+form textarea {
+  min-height: 120px;
+}
+
+form input[type="submit"] {
+  background: #444;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form input[type="submit"]:hover {
+  background: #666;
+}
+
+/* ========== SPOTIFY PLAYER ========== */
+.spotify-player {
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  margin-top: auto;
+  background: #000;
+  padding: 15px 30px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-redes {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-redes img {
+  width: 22px;
+  filter: brightness(0) invert(1);
+  opacity: 0.7;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.footer-redes img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
