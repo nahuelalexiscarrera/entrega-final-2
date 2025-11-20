@@ -1,0 +1,14 @@
+// components/_cards.scss
+@import "../abstracts/variables";
+
+.card {
+  background: rgba(255,255,255,.02);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: $radius;
+  padding: $space-3;
+  box-shadow: $shadow-card;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+
+  &:hover { transform: translateY(-2px); border-color: rgba(255,255,255,.12); }
+}
+.card--service h3 { margin-top: 0; }

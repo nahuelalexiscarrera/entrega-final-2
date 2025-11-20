@@ -1,0 +1,19 @@
+// abstracts/_variables.scss
+$color-bg: #0f1115;
+$color-fg: #f6f7f9;
+$color-accent: #ffc400;
+$color-muted: #a9adb7;
+
+$radius: 12px;
+$space-1: .5rem;
+$space-2: 1rem;
+$space-3: 1.5rem;
+$space-4: 2rem;
+
+$bp-sm: 360px;
+$bp-md: 768px;
+$bp-lg: 1280px;
+
+$shadow-soft: 0 6px 24px rgba(0,0,0,.25);
+$shadow-card: 0 8px 24px rgba(0,0,0,.35);
+$card: $shadow-card;

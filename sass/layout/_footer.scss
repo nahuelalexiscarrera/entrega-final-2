@@ -1,0 +1,24 @@
+// layout/_footer.scss
+.site-footer {
+  border-top: 1px solid rgba(255,255,255,.06);
+  padding: $space-3 0;
+  color: $color-muted;
+}
+.site-footer a:hover { color: $color-accent; }
+
+.footer {
+  color: $color-muted;
+
+a img {
+  display: block;
+  filter: grayscale(20%);
+  transition: filter .2s ease, transform .2s ease;
+}
+
+a:hover img,
+a:focus-visible img {
+  filter: none;
+  transform: translateY(-1px);
+}
+
+}

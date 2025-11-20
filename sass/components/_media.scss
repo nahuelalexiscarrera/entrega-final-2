@@ -1,0 +1,13 @@
+// components/_media.scss
+@import "../abstracts/mixins";
+
+.figure { border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+
+.embed-sticky {
+  position: fixed; bottom: 1rem; right: 1rem;
+  width: min(360px, 92vw); z-index: 40;
+}
+
+@media (max-width: 480px){
+  .embed-sticky { display: none; } // evita superposición en mobile
+}

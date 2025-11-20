@@ -1,0 +1,7 @@
+// base/_reset.scss
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { @include focus-ring; }
+button, input, select, textarea { font-family: inherit; font-size: inherit; }

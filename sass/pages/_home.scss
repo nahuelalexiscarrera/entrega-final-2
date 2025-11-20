@@ -1,0 +1,3 @@
+// pages/_home.scss
+@import "../abstracts/mixins";
+.home .services-grid { @include respond(md){ grid-template-columns: repeat(3, 1fr); } }

@@ -1,0 +1,19 @@
+@import "./abstracts/variables";
+@import "./abstracts/mixins";
+
+@import "./base/reset.scss";
+@import "./base/typography.scss";
+
+@import "./layout/grid.scss";
+@import "./layout/header";
+@import "./layout/footer";
+
+@import "./components/hero";
+@import "./components/cards";
+@import "./components/forms";
+@import "./components/media";
+
+@import "./pages/home";
+@import "./pages/nosotros";
+@import "./pages/servicios";
+@import "./pages/contacto";

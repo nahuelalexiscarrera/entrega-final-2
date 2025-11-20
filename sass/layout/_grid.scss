@@ -1,0 +1,21 @@
+// layout/_grid.scss
+@import "../abstracts/variables";
+@import "../abstracts/mixins";
+
+.container { width: min(1200px, 92vw); margin-inline: auto; }
+.section { padding: max(2rem, 5vh) 0; }
+
+.grid {
+  display: grid; gap: $space-3;
+  @include respond(md){ grid-template-columns: repeat(12, 1fr); gap: $space-4; }
+}
+
+.split {
+  display: grid; gap: $space-3;
+  @include respond(md){ grid-template-columns: 1fr 1fr; align-items: center; }
+}
+.card-grid {
+  display: grid; gap: $space-3;
+  @include respond(sm){ grid-template-columns: repeat(2, 1fr); }
+  @include respond(lg){ grid-template-columns: repeat(3, 1fr); }
+}

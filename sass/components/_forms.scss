@@ -1,0 +1,13 @@
+// components/_forms.scss
+@import "../abstracts/variables";
+
+input, textarea, select {
+  width: 100%;
+  border-radius: $radius;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.04);
+  color: $color-fg;
+  padding: .8rem 1rem;
+}
+label { display:block; margin-bottom:.4rem; color: $color-muted; }
+.form-actions { margin-top: 1rem; }

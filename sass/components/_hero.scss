@@ -1,0 +1,13 @@
+// components/_hero.scss
+@import "../abstracts/variables";
+@import "../abstracts/mixins";
+
+.hero {
+  padding: clamp(2rem, 8vw, 6rem) 0;
+  background:
+    linear-gradient(#0f111580,#0f1115),
+    radial-gradient(1200px circle at 10% -10%, rgba(255,196,0,.12), transparent 40%);
+}
+.hero .title { @include clamp-type(1.8rem, 6vw, 3.2rem); }
+.hero .subtitle { color: $color-muted; max-width: 60ch; }
+.hero .cta { margin-top: 1rem; }
